@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>ENFP-T 活動家人格完整分析報告</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Noto Sans TC',sans-serif;
+    background:#f5f7fb;
+    color:#222;
+    line-height:1.8;
+}
+
+header{
+    background:linear-gradient(135deg,#17b978,#0d8f6b);
+    color:white;
+    padding:60px 10%;
+}
+
+header h1{
+    font-size:48px;
+    font-weight:900;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+    opacity:0.95;
+}
+
+.container{
+    width:90%;
+    max-width:1400px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:35px;
+    margin-bottom:35px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.06);
+}
+
+.section-title{
+    font-size:32px;
+    margin-bottom:25px;
+    color:#0d8f6b;
+    font-weight:800;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.trait{
+    margin-bottom:30px;
+}
+
+.trait-title{
+    display:flex;
+    justify-content:space-between;
+    font-weight:700;
+    margin-bottom:8px;
+}
+
+.bar{
+    width:100%;
+    height:16px;
+    border-radius:20px;
+    background:#e5e5e5;
+    overflow:hidden;
+}
+
+.fill{
+    height:100%;
+    border-radius:20px;
+    transition:1s;
+}
+
+.blue{background:#29b6f6;}
+.yellow{background:#f4b400;}
+.green{background:#1abc9c;}
+.purple{background:#9b59b6;}
+.red{background:#ff5a6e;}
+
+.profile-box{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.profile-text h2{
+    font-size:42px;
+    margin-bottom:10px;
+    color:#17b978;
+}
+
+.profile-text h3{
+    font-size:22px;
+    color:#666;
+    margin-bottom:20px;
+}
+
+.highlight{
+    color:#17b978;
+    font-weight:700;
+}
+
+.list{
+    padding-left:20px;
+}
+
+.list li{
+    margin-bottom:10px;
+}
+
+.extra-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.extra-card{
+    background:#f8fafc;
+    border-radius:16px;
+    padding:20px;
+    border-left:6px solid #17b978;
+}
+
+.extra-card h4{
+    margin-bottom:10px;
+    color:#0d8f6b;
+}
+
+.job-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:20px;
+}
+
+.job{
+    background:linear-gradient(135deg,#ffffff,#eefcf7);
+    border-radius:18px;
+    padding:25px;
+    border:1px solid #d9f3ea;
+}
+
+.job h3{
+    color:#0d8f6b;
+    margin-bottom:10px;
+}
+
+.relationship{
+    background:#fff8f1;
+    border-left:8px solid #ff9800;
+    padding:25px;
+    border-radius:18px;
+}
+
+.energy-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.energy{
+    background:#f4f7ff;
+    border-radius:16px;
+    padding:22px;
+}
+
+.energy h4{
+    color:#2d5fff;
+    margin-bottom:10px;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:#666;
+}
+
+.tag{
+    display:inline-block;
+    background:#17b978;
+    color:white;
+    padding:6px 14px;
+    border-radius:999px;
+    margin:5px;
+    font-size:14px;
+}
+
+.quote{
+    font-size:22px;
+    font-weight:700;
+    color:#17b978;
+    margin-top:20px;
+}
+
+@media(max-width:900px){
+
+    .profile-box{
+        grid-template-columns:1fr;
+    }
+
+    header h1{
+        font-size:34px;
+    }
+
+    .section-title{
+        font-size:26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ENFP-T 活動家人格完整分析</h1>
+    <p>
+        你的核心人格屬於「活動家型（ENFP-T）」，
+        是典型的高創造力、高情感感知、強社交能量人格。
+        你擁有強烈的人際連結能力與自由探索慾望，
+        同時也是一個容易受到情緒與環境影響的人。
+    </p>
+</header>
+
+<div class="container">
+
+    <!-- 人格概覽 -->
+    <section class="card">
+        <div class="profile-box">
+
+            <div class="profile-text">
+                <h2>活動家 ENFP-T</h2>
+                <h3>「熱情、自由、充滿想法的人際型探索者」</h3>
+
+                <p>
+                    你的性格呈現高度的
+                    <span class="highlight">創造力、感受力、社交性與情緒波動性</span>。
+                    你不喜歡被框架限制，
+                    更偏好自由、變化與能夠表達自我的環境。
+                </p>
+
+                <div class="quote">
+                    「你不是沒有方向，而是你的方向太多了。」
+                </div>
+            </div>
+
+            <div>
+                <div class="trait">
+                    <div class="trait-title">
+                        <span>外向 Extraverted</span>
+                        <span>62%</span>
+                    </div>
+                    <div class="bar">
+                        <div class="fill blue" style="width:62%"></div>
+                    </div>
+                </div>
+
+                <div class="trait">
+                    <div class="trait-title">
+                        <span>天馬行空 Intuitive</span>
+                        <span>68%</span>
+                    </div>
+                    <div class="bar">
+                        <div class="fill yellow" style="width:68%"></div>
+                    </div>
+                </div>
+
+                <div class="trait">
+                    <div class="trait-title">
+                        <span>情感細膩 Feeling</span>
+                        <span>60%</span>
+                    </div>
+                    <div class="bar">
+                        <div class="fill green" style="width:60%"></div>
+                    </div>
+                </div>
+
+                <div class="trait">
+                    <div class="trait-title">
+                        <span>隨機應變 Prospecting</span>
+                        <span>78%</span>
+                    </div>
+                    <div class="bar">
+                        <div class="fill purple" style="width:78%"></div>
+                    </div>
+                </div>
+
+                <div class="trait">
+                    <div class="trait-title">
+                        <span>情緒易波動 Turbulent</span>
+                        <span>63%</span>
+                    </div>
+                    <div class="bar">
+                        <div class="fill red" style="width:63%"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 12 項額外特質 -->
+    <section class="card">
+        <h2 class="section-title">12 項額外人格特質分析</h2>
+
+        <div class="extra-grid">
+
+            <div class="extra-card">
+                <h4>1. 社交魅力：88%</h4>
+                <p>很容易與陌生人建立氣氛與連結，具備天然親和力。</p>
+            </div>
+
+            <div class="extra-card">
+                <h4>2. 創意發想：93%</h4>
+                <p>腦中常同時存在大量點子，適合創作與企劃類工作。</p>
+            </div>
+
+            <div class="extra-card">
+                <h4>3. 情緒敏感度：82%</h4>
+                <p>容易察覺他人情緒，但也容易被情緒消耗。</p>
+            </div>
+
+            <div class="extra-card">
+                <h4>4. 行動衝動性：74%</h4>
+                <p>常因一時熱情而投入事情，但後期可能失去耐性。</p>
+            </div>
+
+            <div class="extra-card">
+                <h4>5. 理想主義：91%</h4>
+                <p>對友情、愛情與人生有很高理想與期待。</p>
+            </div>
+
+            <div class="extra-card">
+                <h4>6. 自由需求：95%</h4>
+                <p>極度不喜歡被控制或被規定死板流程。</p>
+            </div>
+
+            <div class="extra-card">
+                <h4>7. 同理能力：86%</h4>
+                <p>容易理解別人的感受，因此常成為朋友的情緒出口。</p>
+            </div>
+
+            <div class="extra-card">
+                <h4>8. 專注穩定度：48%</h4>
+                <p>容易分心，需要透過興趣與熱情維持專注。</p>
+            </div>
+
+            <div class="extra-card">
+                <h4>9. 冒險傾向：79%</h4>
+                <p>願意嘗試新事物，對未知有高度興趣。</p>
+            </div>
+
+            <div class="extra-card">
+                <h4>10. 壓力內耗：76%</h4>
+                <p>外表看起來沒事，但內心容易反覆思考。</p>
+            </div>
+
+            <div class="extra-card">
+                <h4>11. 感情投入度：90%</h4>
+                <p>一旦真正認定某人，會非常認真與投入。</p>
+            </div>
+
+            <div class="extra-card">
+                <h4>12. 成長潛力：94%</h4>
+                <p>你屬於越經歷事情、人格越成熟進化的人。</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 工作風格 -->
+    <section class="card">
+        <h2 class="section-title">你的工作風格</h2>
+
+        <div class="grid">
+
+            <div>
+                <ul class="list">
+                    <li>偏好自由度高的工作環境</li>
+                    <li>適合創意、溝通、企劃類工作</li>
+                    <li>討厭高度重複性工作</li>
+                    <li>容易因熱情爆發而高效率輸出</li>
+                    <li>需要認同感與成就感驅動</li>
+                </ul>
+            </div>
+
+            <div>
+                <ul class="list">
+                    <li>比起制度，更在意團隊氣氛</li>
+                    <li>喜歡有趣的人與有變化的事情</li>
+                    <li>容易拖延不感興趣的工作</li>
+                    <li>不適合被微管理（Micromanagement）</li>
+                    <li>擅長激勵團隊與帶動氛圍</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 職涯 -->
+    <section class="card">
+        <h2 class="section-title">適合你的職涯方向</h2>
+
+        <div class="job-grid">
+
+            <div class="job">
+                <h3>創意與設計</h3>
+                <p>攝影、平面設計、影片創作、品牌設計、UI/UX。</p>
+            </div>
+
+            <div class="job">
+                <h3>內容創作者</h3>
+                <p>YouTube、直播、Podcast、自媒體經營。</p>
+            </div>
+
+            <div class="job">
+                <h3>企劃與行銷</h3>
+                <p>活動企劃、社群經營、品牌行銷、公關。</p>
+            </div>
+
+            <div class="job">
+                <h3>音樂與藝術</h3>
+                <p>吉他、編曲、演出、音樂製作、舞台表演。</p>
+            </div>
+
+            <div class="job">
+                <h3>人際互動型職業</h3>
+                <p>心理輔導、教育、顧問、主持、業務。</p>
+            </div>
+
+            <div class="job">
+                <h3>新創與自由工作</h3>
+                <p>自由接案、個人品牌、創業、跨領域工作。</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 感情 -->
+    <section class="card">
+        <h2 class="section-title">感情與關係模式</h2>
+
+        <div class="relationship">
+            <p>
+                你在感情中屬於「高投入型人格」。
+                一旦認定對方，你會願意付出大量情緒與陪伴。
+                你重視精神交流、理解感與真誠互動，
+                不喜歡冷漠或公式化的關係。
+            </p>
+
+            <br>
+
+            <p>
+                但因為你情緒感知很強，
+                所以當關係出現冷淡、忽略或距離感時，
+                你容易開始內耗、胡思亂想。
+            </p>
+
+            <br>
+
+            <h3>你的感情優勢：</h3>
+            <div>
+                <span class="tag">浪漫</span>
+                <span class="tag">有陪伴感</span>
+                <span class="tag">願意傾聽</span>
+                <span class="tag">重視情緒交流</span>
+                <span class="tag">熱情主動</span>
+            </div>
+
+            <br>
+
+            <h3>需要注意的地方：</h3>
+            <div>
+                <span class="tag">過度內耗</span>
+                <span class="tag">情緒起伏</span>
+                <span class="tag">容易想太多</span>
+                <span class="tag">討厭被冷處理</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 能量 -->
+    <section class="card">
+        <h2 class="section-title">你的能量驅動因素</h2>
+
+        <div class="energy-box">
+
+            <div class="energy">
+                <h4>人際互動</h4>
+                <p>與有趣的人交流會讓你快速恢復能量。</p>
+            </div>
+
+            <div class="energy">
+                <h4>新鮮感</h4>
+                <p>新的體驗與未知感會讓你充滿動力。</p>
+            </div>
+
+            <div class="energy">
+                <h4>情感共鳴</h4>
+                <p>被理解與被認同對你非常重要。</p>
+            </div>
+
+            <div class="energy">
+                <h4>創作輸出</h4>
+                <p>創作能讓你的情緒與想法得到釋放。</p>
+            </div>
+
+            <div class="energy">
+                <h4>自由空間</h4>
+                <p>你需要保有自己的節奏與自主權。</p>
+            </div>
+
+            <div class="energy">
+                <h4>成長感</h4>
+                <p>你不喜歡停滯，會希望一直進步。</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 成長建議 -->
+    <section class="card">
+        <h2 class="section-title">成長建議</h2>
+
+        <ul class="list">
+            <li>建立固定習慣，降低情緒影響效率。</li>
+            <li>避免把所有人的情緒都扛在自己身上。</li>
+            <li>把靈感記錄下來，避免熱情流失。</li>
+            <li>找到真正能長期投入的核心目標。</li>
+            <li>學會在關係中保留自己的空間。</li>
+            <li>不要只靠情緒驅動，要建立紀律。</li>
+        </ul>
+    </section>
+
+</div>
+
+<footer>
+    ENFP-T 活動家人格分析報告 ｜ HTML + CSS + JavaScript 製作
+</footer>
+
+<script>
+
+// 進場動畫
+const fills = document.querySelectorAll('.fill');
+
+window.addEventListener('load',()=>{
+
+    fills.forEach(fill=>{
+
+        const width = fill.style.width;
+        fill.style.width = '0';
+
+        setTimeout(()=>{
+            fill.style.width = width;
+        },300);
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
